@@ -1,0 +1,6 @@
+{
+  "name": "Syfy 2011 WOC Broadcast Archive",
+  "description": "NBCUniversal Cable Network full-year 2011 aircheck archive with original commercials (WOC), 24-hour continuous broadcast logs, large-file MP4 downloads, real database persistence, and Internet Archive integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
